@@ -1,0 +1,2 @@
+import BasketballGame from '../components/BasketballGame';
+export default function Playground(){return <section id="play" className="playground" aria-labelledby="play-heading"><div className="play-head"><span className="eyebrow">04 / THE PLAYGROUND</span><h2 id="play-heading">A productive way to<br/><em>avoid productivity.</em></h2><p>You've looked at enough websites. Take a shot.</p></div><BasketballGame/><a className="skip-game" href="#contact">Skip the game. Talk about work instead. <span aria-hidden="true">↘</span></a></section>}
